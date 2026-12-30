@@ -1,0 +1,14 @@
+[
+  {
+    "name": "returns real data",
+    "tool": "example_search",
+    "args": {"query": "test", "limit": 2},
+    "expect": {"ok": true, "json": {"count": 2, "items.0.id": "*"}}
+  },
+  {
+    "name": "rejects empty input",
+    "tool": "example_search",
+    "args": {"query": ""},
+    "expect": {"ok": false}
+  }
+]

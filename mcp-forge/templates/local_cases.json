@@ -1,0 +1,14 @@
+[
+  {
+    "name": "reads the root filesystem",
+    "tool": "example_disk_usage",
+    "args": {"path": "/"},
+    "expect": {"ok": true, "json": {"path": "/", "used_percent": "*"}}
+  },
+  {
+    "name": "rejects a missing path",
+    "tool": "example_disk_usage",
+    "args": {"path": "/does-not-exist"},
+    "expect": {"ok": false}
+  }
+]
